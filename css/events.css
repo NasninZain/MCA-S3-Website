@@ -1,0 +1,185 @@
+/* CSS for Events page */
+
+.events-container {
+    margin-top: 35px;
+    margin-bottom: 40px;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;  
+    justify-content: center;
+}
+
+.event-card {
+    flex: 0 1 35%;         
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+    border-radius: 12px;
+    background: #0460b1;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: transform 0.2s, box-shadow 0.2s ease;
+    margin: 0px 15px 0px 15px;
+    min-width: 250px;
+    position: relative;
+    animation: fadeUp 0.6s ease both;
+}
+
+.event-card h3 {
+    text-align: center;
+    color: #00bcd4;     
+    font-weight: 700;
+    margin-bottom: 10px;
+    font-family: 'Fredoka One', cursive;
+    font-size: 1.6rem;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+    transition: transform 0.2s;
+}
+
+.event-card p{
+    color: white;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    line-height: 22px;
+}
+
+.event-card:hover {
+    transform: scale(1.02);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+nav a.active {
+    color: #ffd700;               
+    border-bottom: 3px solid #ffd700;
+    padding-bottom: 4px;
+}
+
+nav a {
+    transition: color 0.2s ease, border-bottom 0.2s ease;
+}
+
+.featured-badge {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: #ff9800;
+    color: white;
+    padding: 5px 12px;
+    font-size: 12px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.event-content {
+    flex: 1;
+}
+
+.event-meta {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 10px;
+    font-size: 14px;
+    color: #e0f7fa;
+}
+
+.event-meta i {
+    margin-right: 5px;
+    color: #ff9800;
+}
+
+.event-meta span {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 15px;
+}
+
+.event-card h3:hover {
+    transform: scale(1.05);
+    color: #ff9800;
+}
+
+.event-card:hover .event-image {
+    transform: scale(1.05);
+}
+
+.event-image {
+    width: 180px;
+    border-radius: 10px;
+    height: auto;
+    transition: transform 0.2s;
+}
+
+.section-title {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.faq {
+    max-width: 700px;
+    margin-top: 30px;
+    margin: auto auto 40px;
+}
+
+.faq-item {
+    background: #0460b1;
+    color: white;
+    padding: 20px;
+    border-radius: 12px;
+    /* margin-bottom: 15px; */
+    margin-top: 30px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 20px;
+    text-align: center;
+}
+
+.section-divider {
+    width: 80px;
+    height: 4px;
+    background: #0460b1;
+    margin: 20px auto 20px;
+    border-radius: 4px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 992px) {
+    .event-card {
+        flex: 1 1 45%; 
+    }
+}
+
+@media (max-width: 768px) {
+    .events-container {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .event-card {
+        flex: 1 1 100%;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .event-image {
+        width: 80%;
+        max-width: 250px;
+        margin: 15px auto 0;
+    }
+}
+
+@media (min-width:992px) {
+    .event-card:nth-child(even) {
+        flex-direction: row-reverse;
+    }
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}

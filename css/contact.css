@@ -1,0 +1,307 @@
+/* CSS for Contact page */
+
+nav a.active {
+    color: #ffd700;               
+    border-bottom: 3px solid #ffd700;
+    padding-bottom: 4px;
+}
+
+nav a {
+    transition: color 0.2s ease, border-bottom 0.2s ease;
+}
+
+.contact-page {
+    max-width: 1100px;
+    margin: 60px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.contact-page h2 {
+    font-size: 36px;
+    color: #0460b1;
+    font-family: 'Courier New', Courier, monospace;
+    margin-bottom: 10px;
+}
+
+.contact-page .subtitle {
+    font-size: 18px;
+    color: #555;
+    margin-bottom: 40px;
+}
+
+.contact-cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 50px;
+    margin-top: 0px;
+}
+
+.contact-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    background: #0460b1;
+    color: #ffffff;
+    padding: 20px 25px;
+    border-radius: 12px;
+    min-width: 220px;
+    font-size: 16px;
+    font-family: 'Courier New', Courier, monospace;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.contact-card i {
+    font-size: 20px;
+}
+
+.contact-card span {
+    font-size: 15px;
+}
+
+.contact-card:hover {
+    transform: scale(1.05);
+    background: #03539b;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+
+.quick-contact {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1000px;
+    margin: auto;
+    margin-top: 30px;
+}
+
+.contact-card {
+    padding: 20px;
+    border-radius: 14px;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+    transition: transform 0.3s ease;
+}
+
+.contact-card:hover {
+    transform: translateY(-6px);
+}
+
+.contact-card h4 {
+    color: white;
+    margin-bottom: 10px;
+}
+
+.section-divider {
+    width: 90px;
+    height: 4px;
+    background: #0460b1;
+    margin: 40px auto;
+    border-radius: 20px;
+}
+
+.join-form {
+    background: #0460b1;
+    padding: 5px 30px 18px;
+    border-radius: 14px;
+    max-width: 650px;
+    margin: auto;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+    position: relative;
+    margin-bottom: 50px;
+}
+
+.join-form h3 {
+    color: #00bcd4;
+    font-size: 28px;
+    text-align: center;
+    margin-bottom: 25px;
+    font-family: 'Fredoka One', cursive;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+}
+
+.join-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.join-form label {
+    font-family: 'Courier New', Courier, monospace;
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    font-size: 14px;
+    color: #ffffff;
+    gap: 6px;
+    font-size: 16px;
+}
+
+.join-form input,
+.join-form select,
+.join-form textarea {
+    padding: 12px 15px;
+    border-radius: 8px;
+    border: none;
+    font-size: 15px;
+    font-family: 'Courier New', Courier, monospace;
+    outline: none;
+}
+
+.join-form textarea {
+    min-height: 110px;
+    resize: none;
+}
+
+.join-form .error {
+    color: #ff4d4d;
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 2px;
+    display: none;
+}
+
+/* Focus effect */
+.join-form input:focus,
+.join-form select:focus,
+.join-form textarea:focus {
+    box-shadow: 0 0 0 3px rgba(0,188,212,0.6);
+}
+
+.join-form button {
+    font-family: 'Courier New', Courier, monospace;
+    background: #ff9800;
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 14px 0px 14px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s;
+}
+
+.join-form button:hover {
+    background: #ffa726;
+    transform: scale(1.05);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.3);
+}
+
+.success-message {
+    display: none;
+    margin-top: 25px;
+    background: #00c853;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 10px;
+    font-size: 16px;
+    animation: successPop 0.6s ease forwards;
+}
+
+.join-steps {
+    margin-bottom: 60px;
+    text-align: center;
+}
+
+.steps-container {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.step-card {
+    background: #0460b1;
+    color: white;
+    padding: 20px;
+    width: 220px;
+    border-radius: 14px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.step-card span {
+    display: inline-block;
+    background: white;
+    color: #0460b1;
+    width: 36px;
+    height: 36px;
+    line-height: 36px;
+    border-radius: 50%;
+    font-weight: bold;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-family: 'Courier New', Courier, monospace;
+
+}
+
+.step-card p {
+    margin-bottom: 10px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+
+@keyframes successPop {
+    0% {
+        transform: scale(0.5);
+        opacity: 0;
+    }
+    70% {
+        transform: scale(1.05);
+        opacity: 1;
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* Responsive Design */
+
+@media (max-width: 900px) {
+    .contact-page h2 {
+        font-size: 32px;
+    }
+
+    .join-form {
+        padding: 30px 25px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .contact-card {
+        gap: 15px;
+        margin: 5px 5px;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+        margin: 10px 10px;
+    }
+
+    .join-form {
+        max-width: 90%;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .contact-page h2 {
+        font-size: 28px;
+    }
+
+    .join-form h3 {
+        font-size: 24px;
+    }
+
+    .join-form button {
+        font-size: 16px;
+    }
+}

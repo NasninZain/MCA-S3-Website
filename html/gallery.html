@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - CA Department</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/gallery.css">
+    <link rel="stylesheet" href="../css/footer.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+<body>
+
+<header>
+
+    <div class="logo">
+            <img src="../assets/logo.png" alt="CA Logo">
+            <h2>CA DEPARTMENT</h2>
+    </div>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="gallery.html" class="active">Gallery</a></li>
+            <li><a href="contact.html">Contact/Join</a></li>
+        </ul>
+    </nav>
+</header>
+
+    <div class="banner" style="background-image:url('../assets/gallery-banner.png');"></div>
+
+    <!-- Page Content -->
+    
+    <section class="gallery-section">
+        <h2 class="section-title">Moments & Milestones</h2>
+        <p class="section-subtitle">
+            A glimpse into our campus life, events, and achievements.
+        </p>
+
+        <div class="gallery-filters">
+            <span class="active">All</span>
+            <span data-tag="Campus">Campus</span>
+            <span data-tag="Events">Events</span>
+            <span data-tag="Achievements">Achievements</span>
+        </div>
+
+
+        <div class="gallery-grid">
+
+        <!-- Gallery Item -->
+            <div class="gallery-card" data-tag="Campus">
+                <img src="../assets/gallery1.png" alt="Campus View">
+                <span class="gallery-tag campus">Campus</span>
+                <div class="gallery-info">
+                    <h4>Our Campus</h4>
+                    <p>A vibrant learning environment for innovation and growth.</p>
+                </div>
+            </div>
+
+            <div class="gallery-card" data-tag="Achievements">
+                <img src="../assets/gallery3.png" alt="Student Winnings">
+                <span class="gallery-tag achievements">Achievements</span>
+                <div class="gallery-info">
+                    <h4>Student Achievement</h4>
+                    <p>Recognized excellence at inter-college level.</p>
+                </div>
+            </div>
+
+            <div class="gallery-card" data-tag="Events">
+                <img src="../assets/gallery2.png" alt="Tech Fest">
+                <span class="gallery-tag events">Events</span>
+                <div class="gallery-info">
+                    <h4>ElectroRush</h4>
+                    <p>High-energy competitions and technical brilliance.</p>
+                </div>
+            </div>
+
+            <div class="gallery-card" data-tag="Campus">
+                <img src="../assets/gallery4.png" alt="Computer Lab">
+                <span class="gallery-tag campus">Campus</span>
+                <div class="gallery-info">
+                    <h4>Computer Lab</h4>
+                    <p>State-of-the-art systems enabling hands-on learning.</p>
+                </div>
+            </div>
+
+            <div class="gallery-card" data-tag="Campus">
+                <img src="../assets/gallery5.png" alt="Conference">
+                <span class="gallery-tag events">Events</span>
+                <div class="gallery-info">
+                    <h4>TechSphere Conference</h4>
+                    <p>Industry experts sharing insights on emerging technologies.</p>
+                </div>
+            </div>
+
+            <div class="gallery-card" data-tag="Campus">
+                <img src="../assets/gallery6.png" alt="Graduating Students">
+                <span class="gallery-tag achievements">Achievements</span>
+                <div class="gallery-info">
+                    <h4>Award Ceremony</h4>
+                    <p>Celebrating excellence in academics and innovation.</p>
+                </div>
+            </div>
+
+            <div class="gallery-card" data-tag="Campus">
+                <img src="../assets/gallery7.png" alt="Library cum Computer Lab">
+                <span class="gallery-tag campus">Campus</span>
+                <div class="gallery-info">
+                    <h4>Department Library</h4>
+                    <p>A resource-rich space supporting academic excellence.</p>
+                </div>
+            </div>
+
+            <div class="gallery-card" data-tag="Campus">
+                <img src="../assets/gallery8.png" alt="Exhibition">
+                <span class="gallery-tag achievements">Achievements</span>
+                <div class="gallery-info">
+                    <h4>CyberConnect</h4>
+                    <p>Outstanding student projects evaluated by experts.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+
+<footer class="footer">
+    <div class="footer-container">
+
+        <!-- Quick Links -->
+        <div class="footer-section">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact/Join</a></li>
+            </ul>
+        </div>
+
+        <!-- Contact -->
+        <div class="footer-section">
+            <h4>Contact Us</h4>
+            <p>Email: cadepartment@gmail.com</p>
+            <p>Phone: +966 509876543</p>
+            <p>Location: Foreign Model College, Dammam, Saudi Arabia</p>
+        </div>
+
+        <!-- Social -->
+        <div class="footer-section">
+            <h4>Follow Us</h4>
+            <div class="social-icons">
+                <a href="#" aria-label="Facebook">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="#" aria-label="Instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="#" aria-label="LinkedIn">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+            </div>
+        </div>
+        
+    </div>
+
+    <div class="footer-bottom">
+        © 2025 Department of Computer Applications | All Rights Reserved
+    </div>
+</footer>
+
+    <script src="../js/gallery.js"></script>
+
+</body>
+</html>

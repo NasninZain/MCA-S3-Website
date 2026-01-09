@@ -1,0 +1,88 @@
+/* CSS for footer */
+
+* {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 18px;
+}
+.footer {
+    background: #1f2933;
+    color: #ffffff;
+    padding: 40px 20px 20px;
+    font-size: 14px;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 40px;
+    text-align: center;
+}
+
+.footer-section {
+    flex: 1;                   
+    min-width: 200px;
+}
+
+.footer-section h4 {
+    margin-bottom: 12px;
+    font-size: 16px;
+    color: #00bcd4;
+}
+
+.footer-section p,
+.footer-section li {
+    margin-bottom: 8px;
+    color: #d1d5db;
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-section a {
+    color: #d1d5db;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.footer-section a:hover {
+    color: #00bcd4;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 30px;
+    padding-top: 15px;
+    border-top: 1px solid #374151;
+    font-size: 13px;
+    color: #9ca3af;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.social-icons a {
+    width: 40px;
+    height: 40px;
+    background: #374151;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 18px;
+    transition: background 0.2s, transform 0.2s;
+}
+
+.social-icons a:hover {
+    background: #00bcd4;
+    transform: translateY(-3px);
+}
